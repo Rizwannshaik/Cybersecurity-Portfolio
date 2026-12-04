@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Cybersecurity Analyst &amp; Security Researcher</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://googleapis.com">
+  <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo"><span class="accent">&gt;_</span> yourname.sec</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#lab">Home Lab</a></li>
+          <li><a href="#projects">Writeups &amp; Labs</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <p class="terminal-tag">// SOC ANALYST • INCIDENT RESPONDER • SECURITY RESEARCHER</p>
+      <h1>Defending infrastructure through <span class="accent">detection engineering</span> and hands-on analysis.</h1>
+      <p class="hero-sub">
+        I investigate security alerts, build virtualized SIEM/SOAR detection labs, and document actionable remediation workflows across blue and purple team operations.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Explore Case Studies</a>
+        <a href="resume.pdf" class="btn btn-outline" target="_blank">Download Resume (PDF)</a>
+      </div>
+      <div class="social-bar">
+        <a href="https://github.com" target="_blank">GitHub</a>
+        <span>•</span>
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+        <span>•</span>
+        <a href="https://tryhackme.com" target="_blank">TryHackMe</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured SOC Home Lab Architecture -->
+  <section id="lab" class="section">
+    <div class="container">
+      <h2 class="section-title"><span class="accent">01.</span> Virtualized SOC &amp; Detection Lab</h2>
+      <p class="section-desc">
+        End-to-end threat detection and incident response environment built to simulate real-world attacks, tune SIEM rules, and automate alert enrichment.
+      </p>
+
+      <div class="lab-grid">
+        <div class="lab-card">
+          <h3>Telemetry &amp; SIEM</h3>
+          <p>Deployed <strong>Wazuh</strong> and <strong>Splunk</strong> to ingest Windows Sysmon logs, Linux auditd events, and network flows for real-time correlation.</p>
+          <div class="tags">
+            <span>Wazuh</span><span>Splunk</span><span>Sysmon</span>
+          </div>
+        </div>
+        <div class="lab-card">
+          <h3>Network IDS &amp; DFIR</h3>
+          <p>Configured <strong>Suricata</strong> for signature-based network intrusion detection alongside <strong>Velociraptor</strong> for live endpoint artifact collection.</p>
+          <div class="tags">
+            <span>Suricata</span><span>Velociraptor</span><span>Wireshark</span>
+          </div>
+        </div>
+        <div class="lab-card">
+          <h3>SOAR &amp; Threat Intel</h3>
+          <p>Integrated <strong>TheHive</strong>, <strong>Cortex</strong>, and <strong>MISP</strong> to automate IoC lookups, case management, and alert triage playbooks.</p>
+          <div class="tags">
+            <span>TheHive</span><span>Cortex</span><span>MISP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Writeups & Case Studies -->
+  <section id="projects" class="section alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title"><span class="accent">02.</span> Investigations &amp; Technical Writeups</h2>
+          <p class="section-desc">Structured reports covering alert triage, adversary simulation, and vulnerability remediation.</p>
+        </div>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="soc">SOC / Blue Team</button>
+          <button class="filter-btn" data-filter="red">Offensive / VAPT</button>
+          <button class="filter-btn" data-filter="devsecops">DevSecOps</button>
+        </div>
+      </div>
+
+      <div class="cards-grid" id="project-grid">
+        <!-- Card 1 -->
+        <article class="project-card" data-category="soc">
+          <div class="card-top">
+            <span class="badge badge-blue">SOC / DFIR</span>
+            <span class="date">Case Study</span>
+          </div>
+          <h3>Brute-Force to Lateral Movement Investigation</h3>
+          <p>Analyzed anomalous RDP authentication logs in Splunk, isolated compromised host artifacts via Velociraptor, and authored a custom Sigma detection rule.</p>
+          <div class="tags">
+            <span>Splunk</span><span>Sysmon</span><span>Sigma</span>
+          </div>
+          <a href="#" class="card-link">Read Full Report &rarr;</a>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="project-card" data-category="red">
+          <div class="card-top">
+            <span class="badge badge-red">Penetration Test</span>
+            <span class="date">VAPT Report</span>
+          </div>
+          <h3>Internal Active Directory Assessment</h3>
+          <p>Identified Kerberoasting and SMB signing misconfigurations in an enterprise lab environment; delivered executive risk ratings and GPO remediation steps.</p>
+          <div class="tags">
+            <span>Active Directory</span><span>Impacket</span><span>BloodHound</span>
+          </div>
+          <a href="#" class="card-link">Read Full Report &rarr;</a>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="project-card" data-category="devsecops">
+          <div class="card-top">
+            <span class="badge badge-green">DevSecOps</span>
+            <span class="date">Automation</span>
+          </div>
+          <h3>CI/CD Dependency &amp; Container Vulnerability Pipeline</h3>
+          <p>Integrated automated SAST and SCA scanning into GitHub Actions to block high-severity CVEs prior to container deployment.</p>
+          <div class="tags">
+            <span>GitHub Actions</span><span>Snyk</span><span>Docker</span>
+          </div>
+          <a href="#" class="card-link">View Repository &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications & Skills -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <h2 class="section-title"><span class="accent">03.</span> Verified Credentials &amp; Core Stack</h2>
+      <div class="cert-grid">
+        <div class="cert-card">
+          <h4>CompTIA Security+</h4>
+          <p>SY0-701 • Network Security, Threat Management &amp; Cryptography</p>
+          <a href="#" target="_blank" class="verify-link">Verify Credential &nearr;</a>
+        </div>
+        <div class="cert-card">
+          <h4>Certified Ethical Hacker (CEH)</h4>
+          <p>EC-Council • Vulnerability Assessment &amp; Exploitation Methodology</p>
+          <a href="#" target="_blank" class="verify-link">Verify Credential &nearr;</a>
+        </div>
+        <div class="cert-card">
+          <h4>Google Cybersecurity Certificate</h4>
+          <p>SIEM Operations, Linux, SQL, Python Automation &amp; Risk Frameworks</p>
+          <a href="#" target="_blank" class="verify-link">Verify Credential &nearr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer id="contact" class="footer">
+    <div class="container footer-content">
+      <div>
+        <h2>Ready to collaborate or discuss a security role?</h2>
+        <p>Reach out via email or connect on LinkedIn.</p>
+      </div>
+      <div class="footer-actions">
+        <a href="mailto:you@yourdomain.com" class="btn btn-primary">you@yourdomain.com</a>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; 2026 Your Name. Built for security research and portfolio showcase.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Interactive Category Filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.project-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.getAttribute('data-filter');
+
+        cards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
