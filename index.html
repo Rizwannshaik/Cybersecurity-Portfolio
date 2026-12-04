@@ -1,294 +1,175 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rizwann Shaik | SOC & Cybersecurity Analyst</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rizwann Shaik | Cybersecurity Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header class="navbar">
-    <div class="container nav-flex">
-      <a href="#" class="logo">RIZWANN<span>.SEC</span></a>
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#labs">Labs</a></li>
-          <li><a href="#investigations">Investigations</a></li>
-          <li><a href="#certifications">Certifications</a></li>
-          <li><a href="#education">Education</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
 
-  <section class="hero">
-    <div class="container">
-      <p class="eyebrow">SOC / CYBERSECURITY ANALYST</p>
-      <h1>Rizwann Shaik</h1>
-      <p class="subtitle">
-        Cybersecurity Analyst transitioning from Enterprise Network Operations (NOC L1/L2).
-        Focused on SIEM triage, threat hunting, incident response, and network defense.
-      </p>
-      <div class="hero-actions">
-        <a href="Rizwann_Shaik_Resume.pdf" class="btn btn-primary" download>Download Resume</a>
-        <a href="#investigations" class="btn btn-outline">View Investigations</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="experience" class="section">
-    <div class="container">
-      <span class="section-tag">01. BACKGROUND & TOOLING</span>
-      <h2>Experience & Tech Stack</h2>
-
-      <div class="card exp-card">
-        <div class="card-header">
-          <div>
-            <h3>Network Engineer (NOC L1/L2)</h3>
-            <p class="muted">ITC Infotech • Enterprise Infrastructure & Security Operations</p>
-          </div>
-          <span class="badge badge-active">2023 – 2025</span>
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <div class="logo">RS<span>.</span></div>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#labs">Labs</a></li>
+                <li><a href="#writeups">Writeups</a></li>
+                <li><a href="#certs">Certifications</a></li>
+            </ul>
         </div>
-        <ul class="bullet-list">
-          <li>Monitored enterprise network health, perimeter telemetry, and availability alerts using SolarWinds and Zabbix.</li>
-          <li>Managed network access control policies, endpoint posture compliance, and RADIUS authentication via Cisco ISE.</li>
-          <li>Investigated perimeter firewall events, VPN anomalies, and traffic rules across Forcepoint NGFW appliances.</li>
-          <li>Triaged P1/P2 infrastructure incidents, executed root-cause analysis, and maintained SLA workflows in ServiceNow.</li>
-        </ul>
-      </div>
+    </nav>
 
-      <div class="grid-3">
-        <div class="card">
-          <h3>SIEM / EDR & Triage</h3>
-          <p class="muted">Wazuh, Splunk, ELK Stack, Sysmon, Velociraptor, Sigma Rules, Wireshark</p>
-        </div>
-        <div class="card">
-          <h3>Network & Perimeter</h3>
-          <p class="muted">Cisco ISE, Forcepoint NGFW, SolarWinds, Zabbix, TCP/IP, DNS, VPN, IDS/IPS</p>
-        </div>
-        <div class="card">
-          <h3>SOC & Scripting</h3>
-          <p class="muted">Python, Bash, PowerShell, Linux, ServiceNow ITSM, MITRE ATT&CK, IOC Enrichment</p>
-        </div>
-      </div>
-    </div>
-  </section>
-              <div class="card-header">
-                <h3>Threat Intelligence Honeypot</h3>
-                <span class="badge badge-progress">Building / In Progress</span>
-              </div>
-              <p>Interactive SSH/Telnet deception environment deployed to capture automated brute-force campaigns and attacker post-exploitation commands.</p>
-              <ul>
-                <li>Forwarding live attacker session telemetry from <strong>Cowrie</strong> into <strong>ELK</strong> and <strong>Wazuh</strong> for IOC extraction and trend analysis.</li>
-              </ul>
+    <!-- Hero Section -->
+    <header id="about" class="hero">
+        <div class="container hero-content">
+            <h1>Rizwann Shaik</h1>
+            <p class="tagline">SOC Analyst | Transitioning Network Engineer (NOC)</p>
+            <div class="contact-info">
+                <span><i class="fas fa-envelope"></i> rizzu1307@gmail.com</span>
+                <span><i class="fas fa-phone"></i> +91 9494390398</span>
+                <span><i class="fas fa-map-marker-alt"></i> Andhra Pradesh, India</span>
             </div>
-            <div class="tags">
-              <span class="tag">Cowrie</span>
-              <span class="tag">ELK Stack</span>
-              <span class="tag">Wazuh</span>
-              <span class="tag">Threat Intel</span>
-            </div>
-          </div>
+            <a href="Rizwann_Shaik_Resume.pdf" class="btn-primary" target="_blank"><i class="fas fa-file-pdf"></i> Download Resume</a>
+        </div>
+    </header>
 
-          <div class="card">
-            <div>
-              <div class="card-header">
-                <h3>Python Security Automation &amp; Utilities</h3>
-                <span class="badge badge-active">Active on GitHub</span>
-              </div>
-              <p>Lightweight command-line utilities developed to speed up repetitive L1/L2 SOC triage and log enrichment tasks.</p>
-              <ul>
-                <li>Automating log parsing, IOC extraction, reputation lookups, and standardized incident reporting templates.</li>
-              </ul>
+    <!-- Experience & Tech Stack -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Professional Journey</h2>
+            <p class="bio">Leveraging a strong background as a <strong>NOC L1/L2 Engineer</strong> at ITC Infotech (2023–2025), specializing in enterprise monitoring and network stability. Now pivoting into Cybersecurity with a focus on SOC operations, threat detection, and incident response.</p>
+            
+            <div class="tech-grid">
+                <!-- Card 1 -->
+                <div class="tech-card">
+                    <h3>SIEM / EDR</h3>
+                    <ul>
+                        <li>Log Analysis</li>
+                        <li>Incident Triage</li>
+                        <li>Threat Hunting</li>
+                    </ul>
+                </div>
+                <!-- Card 2 -->
+                <div class="tech-card">
+                    <h3>Network & Perimeter</h3>
+                    <ul>
+                        <li>SolarWinds / Zabbix</li>
+                        <li>Cisco ISE</li>
+                        <li>Forcepoint NGFW</li>
+                    </ul>
+                </div>
+                <!-- Card 3 -->
+                <div class="tech-card">
+                    <h3>SOC & Scripting</h3>
+                    <ul>
+                        <li>Python Automation</li>
+                        <li>ServiceNow (ITSM)</li>
+                        <li>Bash/Linux</li>
+                    </ul>
+                </div>
             </div>
-            <div class="tags">
-              <span class="tag">Python</span>
-              <span class="tag">Bash</span>
-              <span class="tag">Log Parsing</span>
-              <span class="tag">SOC Automation</span>
-            </div>
-          </div>
         </div>
-      </div>
-    </section>
-        <!-- 03. Investigations & Technical Writeups -->
-    <section id="investigations" class="alt-bg">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <div class="section-num">03. PRACTICAL INVESTIGATIONS</div>
-            <h2 class="section-title">Investigations &amp; Technical Writeups</h2>
-            <p class="section-subtitle">Structured reports covering alert triage, adversary simulation, and vulnerability remediation across 100+ InfoSecLabs, TryHackMe, and LetsDefend investigations.</p>
-          </div>
-          <div class="filter-buttons">
-            <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="soc">SOC / Blue Team</button>
-            <button class="filter-btn" data-filter="red">Offensive / VAPT</button>
-            <button class="filter-btn" data-filter="devsecops">DevSecOps</button>
-          </div>
-        </div>
-
-        <div class="grid-3" id="project-grid">
-          <article class="card project-card" data-category="soc">
-            <div>
-              <div class="card-top">
-                <span class="badge badge-blue">SOC / DFIR</span>
-                <span class="date">Case Study</span>
-              </div>
-              <h3>Brute-Force to Lateral Movement Investigation</h3>
-              <p>Analyzed anomalous RDP authentication logs in SIEM, isolated compromised host artifacts via Velociraptor, and authored a custom Sigma detection rule.</p>
-            </div>
-            <div>
-              <div class="tags"><span class="tag">Wazuh / Splunk</span><span class="tag">Sysmon</span><span class="tag">Sigma</span></div>
-              <a href="https://github.com" target="_blank" rel="noopener" class="card-link">Read Full Report &rarr;</a>
-            </div>
-          </article>
-
-          <article class="card project-card" data-category="red">
-            <div>
-              <div class="card-top">
-                <span class="badge badge-red">Penetration Test</span>
-                <span class="date">VAPT Report</span>
-              </div>
-              <h3>Internal Active Directory Assessment</h3>
-              <p>Identified Kerberoasting and SMB signing misconfigurations in an enterprise lab environment; delivered executive risk ratings and GPO remediation steps.</p>
-            </div>
-            <div>
-              <div class="tags"><span class="tag">Active Directory</span><span class="tag">Impacket</span><span class="tag">BloodHound</span></div>
-              <a href="https://github.com/Rizwannshaik" target="_blank" rel="noopener" class="card-link">Read Full Report &rarr;</a>
-            </div>
-          </article>
-
-          <article class="card project-card" data-category="devsecops">
-            <div>
-              <div class="card-top">
-                <span class="badge badge-green">DevSecOps</span>
-                <span class="date">Automation</span>
-              </div>
-              <h3>CI/CD Dependency &amp; Container Vulnerability Pipeline</h3>
-              <p>Integrated automated SAST and SCA scanning into GitHub Actions using Snyk to block high-severity CVEs prior to container deployment.</p>
-            </div>
-            <div>
-              <div class="tags"><span class="tag">GitHub Actions</span><span class="tag">Snyk</span><span class="tag">Docker</span></div>
-              <a href="https://github.com/Rizwannshaik" target="_blank" rel="noopener" class="card-link">View Repository &rarr;</a>
-            </div>
-          </article>
-        </div>
-      </div>
     </section>
 
-    <!-- 04. Verified Credentials -->
-    <section id="certifications">
-      <div class="container">
-        <div class="section-num">04. INDUSTRY CREDENTIALS</div>
-        <h2 class="section-title">Verified Certifications</h2>
-        <p class="section-subtitle">Industry-recognized security credentials validating defensive operations, ethical hacking, and incident triage.</p>
-        <div class="cert-grid">
-          <div class="cert-card">
-            <div>
-              <h4>Certified Ethical Hacker (CEHv12)</h4>
-              <p>EC-Council • Vulnerability Assessment, Exploitation Methodology &amp; Attack Vectors</p>
-              <div class="cert-id">Cert ID: ECC3572461089</div>
+    <!-- Labs & Projects -->
+    <section id="labs" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Home Labs</h2>
+            <div class="card-grid">
+                <div class="project-card">
+                    <span class="status badge-progress">In Progress</span>
+                    <h3>Enterprise SOC Lab</h3>
+                    <p>Setting up a distributed SIEM environment to monitor simulated network traffic.</p>
+                </div>
+                <div class="project-card">
+                    <span class="status badge-progress">Building</span>
+                    <h3>Malware Analysis Sandbox</h3>
+                    <p>Isolated Windows/Linux environment for dynamic and static malware analysis.</p>
+                </div>
+                <div class="project-card">
+                    <span class="status badge-progress">In Progress</span>
+                    <h3>Threat Intel Honeypot</h3>
+                    <p>Deploying Cowrie/Dionaea to capture real-world brute force attack patterns.</p>
+                </div>
+                <div class="project-card">
+                    <span class="status badge-progress">Building</span>
+                    <h3>Python Security Automation</h3>
+                    <p>Scripts for automated IP reputation checking and log parsing.</p>
+                </div>
             </div>
-            <a href="https://eccouncil.org" target="_blank" rel="noopener" class="verify-link">Verify Credential &nearr;</a>
-          </div>
-
-          <div class="cert-card">
-            <div>
-              <h4>CompTIA Security+ (SY0-701)</h4>
-              <p>CompTIA • Network Security, Threat Management, SOC Operations &amp; Cryptography</p>
-              <div class="cert-id">Verified Credential (2026)</div>
-            </div>
-            <a href="https://credly.com" target="_blank" rel="noopener" class="verify-link">Verify Credential &nearr;</a>
-          </div>
-
-          <div class="cert-card">
-            <div>
-              <h4>Google Cybersecurity Certificate</h4>
-              <p>Google • SIEM Operations, Linux, SQL, Python Automation &amp; Risk Frameworks</p>
-              <div class="cert-id">Verified Credential (2026)</div>
-            </div>
-            <a href="https://coursera.org" target="_blank" rel="noopener" class="verify-link">Verify Credential &nearr;</a>
-          </div>
-
-          <div class="cert-card">
-            <div>
-              <h4>Alert Investigation &amp; SOC Basic</h4>
-              <p>InfoSecLabs • Phishing Analysis, Endpoint Telemetry &amp; Incident Response Workflows</p>
-              <div class="cert-id">IDs: CERT-2026-9-3572-OOSAKQ / CERT-2026-2-3572-TSXDLD</div>
-            </div>
-            <a href="https://infoseclabs.io" target="_blank" rel="noopener" class="verify-link">Verify Credential &nearr;</a>
-          </div>
-
-          <div class="cert-card">
-            <div>
-              <h4>Introduction to Cybersecurity</h4>
-              <p>Cisco Networking Academy • Network Defense, Threat Landscape &amp; Security Fundamentals</p>
-              <div class="cert-id">Cert ID: 71f1524a-96d5-4c94-a403-67ba26563c23</div>
-            </div>
-            <a href="https://credly.com" target="_blank" rel="noopener" class="verify-link">Verify Credential &nearr;</a>
-          </div>
         </div>
-      </div>
     </section>
-    <!-- 05. Academic Background -->
-    <section id="education" class="alt-bg">
-      <div class="container">
-        <div class="section-num">05. EDUCATION</div>
-        <h2 class="section-title">Academic Background</h2>
-        <div class="exp-box">
-          <div class="exp-top">
-            <div class="exp-role">Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</div>
-            <div class="exp-meta">2020 – 2024</div>
-          </div>
-          <p style="color: var(--text-secondary);"><strong>Specialization:</strong> Internet of Things (IoT), Cybersecurity &amp; Blockchain Technology</p>
+
+    <!-- Investigations/Writeups -->
+    <section id="writeups" class="section">
+        <div class="container">
+            <h2 class="section-title">Investigations & Writeups</h2>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="btn-filter active" onclick="filterSelection('all')">All</button>
+                <button class="btn-filter" onclick="filterSelection('blue')">SOC / Blue Team</button>
+                <button class="btn-filter" onclick="filterSelection('red')">Offensive / VAPT</button>
+                <button class="btn-filter" onclick="filterSelection('devsecops')">DevSecOps</button>
+            </div>
+
+            <div class="writeup-container">
+                <!-- Item 1 -->
+                <div class="writeup-item blue">
+                    <h4>Brute Force Detection Analysis</h4>
+                    <p>Investigating unauthorized login attempts via Zabbix logs.</p>
+                </div>
+                <!-- Item 2 -->
+                <div class="writeup-item red">
+                    <h4>CTF: Buffer Overflow Exploit</h4>
+                    <p>Step-by-step breakdown of a memory corruption vulnerability.</p>
+                </div>
+                <!-- Item 3 -->
+                <div class="writeup-item devsecops">
+                    <h4>CI/CD Pipeline Security</h4>
+                    <p>Integrating SAST tools into a GitHub Actions workflow.</p>
+                </div>
+            </div>
         </div>
-      </div>
     </section>
-  </main>
 
-  <!-- Footer / Contact -->
-  <footer id="contact" class="footer">
-    <div class="container footer-content">
-      <div>
-        <h2>Ready to collaborate or discuss a security role?</h2>
-        <p>Available for L1/L2 SOC Analyst, Incident Response, and Security Operations opportunities.</p>
-      </div>
-      <div class="footer-actions">
-        <a href="mailto:rizzu1307@gmail.com" class="btn btn-primary">rizzu1307@gmail.com</a>
-        <a href="https://linkedin.com" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
-      </div>
-    </div>
-    <div class="container copyright">
-      <div class="contact-links" style="margin-bottom: 14px;">
-        <a href="https://github.com/Rizwannshaik" target="_blank" rel="noopener">GitHub</a><span>•</span>
-        <a href="https://tryhackme.com" target="_blank" rel="noopener">TryHackMe</a><span>•</span>
-        <span>+91-9494390398</span>
-      </div>
-      <p>&copy; 2026 Rizwann Shaik. Built for security research and portfolio showcase.</p>
-    </div>
-  </footer>
+    <!-- Certifications & Education -->
+    <section id="certs" class="section bg-alt">
+        <div class="container grid-2">
+            <div>
+                <h2 class="section-title">Certifications</h2>
+                <ul class="cert-list">
+                    <li><i class="fas fa-check-circle"></i> CEHv12 <a href="#" target="_blank">Verify</a></li>
+                    <li><i class="fas fa-check-circle"></i> CompTIA Security+</li>
+                    <li><i class="fas fa-check-circle"></i> Google Cybersecurity Professional</li>
+                    <li><i class="fas fa-check-circle"></i> InfoSecLabs Certification</li>
+                    <li><i class="fas fa-check-circle"></i> Cisco Intro to Cybersecurity</li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="section-title">Academic Background</h2>
+                <div class="edu-item">
+                    <h3>B.Tech in Computer Science</h3>
+                    <p>Specialization: IoT, Cybersecurity & Blockchain</p>
+                    <p class="date">2020 – 2024</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <script>
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('.project-card');
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Rizwann Shaik. All rights reserved.</p>
+        </div>
+    </footer>
 
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const filter = btn.getAttribute('data-filter');
-
-        cards.forEach(card => {
-          if (filter === 'all' || card.getAttribute('data-category') === filter) {
-            card.style.display = 'flex';
-          } else {
-            card.style.display = 'none';
-          }
-        });
-      });
-    });
-  </script>
+    <script src="script.js"></script>
 </body>
 </html>
