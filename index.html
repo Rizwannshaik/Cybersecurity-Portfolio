@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rizwann Shaik | Cybersecurity Researcher</title>
     <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
-<body class="theme-all"> <!-- Default Theme -->
+<body class="theme-all">
 
     <!-- Navigation -->
     <nav>
@@ -34,7 +36,7 @@
             </div>
             <h1>Rizwann Shaik</h1>
             <p class="tagline">Cybersecurity Researcher & Practitioner</p>
-            <p class="bio-short">NOC Engineer transitioning to SOC Operations | Specialized in Network Security & Incident Response.</p>
+            <p class="bio-short">NOC Engineer transitioning to SOC Operations | Specialized in Network Security, Infrastructure Monitoring, and Incident Response.</p>
             <div class="contact-mini">
                 <span><i class="fas fa-envelope"></i> rizzu1307@gmail.com</span>
                 <span><i class="fas fa-phone"></i> +91 9494390398</span>
@@ -45,25 +47,34 @@
     <!-- Experience Section -->
     <section id="experience" class="section">
         <div class="container">
-            <h2 class="section-title">Professional Journey</h2>
+            <h2 class="section-title">Professional Experience</h2>
             <div class="experience-card">
                 <div class="exp-header">
-                    <h3>NOC L1/L2 Engineer</h3>
-                    <span>ITC Infotech | Accor Hotels Client</span>
-                    <span class="date-badge">2023 – 2025</span>
+                    <h3>Network Engineer (NOC L1/L2)</h3>
+                    <span>ITC Infotech</span>
+                    <span class="date-badge">Nov 2024 – Aug 2026</span>
                 </div>
-                <p>Managed critical network infrastructure for global hospitality leader (Accor), ensuring 99.9% uptime through proactive monitoring and incident lifecycle management.</p>
+                <p>Monitoring global network and security infrastructure across <strong>4,000+ locations</strong>. Responsible for ensuring high availability and rapid response to network anomalies within enterprise environments.</p>
                 <ul class="exp-skills">
-                    <li><i class="fas fa-check"></i> Enterprise Monitoring: SolarWinds, Zabbix</li>
-                    <li><i class="fas fa-check"></i> Network Security: Cisco ISE, Forcepoint NGFW</li>
-                    <li><i class="fas fa-check"></i> Incident Management: ServiceNow (ITSM)</li>
+                    <li><i class="fas fa-check-circle"></i> SolarWinds & Zabbix (Global Monitoring)</li>
+                    <li><i class="fas fa-check-circle"></i> Cisco ISE & Forcepoint NGFW Log Analysis</li>
+                    <li><i class="fas fa-check-circle"></i> Incident Lifecycle Management via ServiceNow</li>
                 </ul>
             </div>
 
             <div class="tech-grid">
-                <div class="tech-card"><h3>SIEM / EDR</h3><ul><li>Log Analysis</li><li>Incident Triage</li><li>Threat Hunting</li></ul></div>
-                <div class="tech-card"><h3>Network/Perimeter</h3><ul><li>Cisco ISE</li><li>NGFW Management</li><li>Traffic Analysis</li></ul></div>
-                <div class="tech-card"><h3>SOC / Scripting</h3><ul><li>Python Automation</li><li>Linux Hardening</li><li>Bash Scripting</li></ul></div>
+                <div class="tech-card">
+                    <h3>SIEM / EDR</h3>
+                    <ul><li>Log Aggregation</li><li>Incident Triage</li><li>Threat Hunting</li></ul>
+                </div>
+                <div class="tech-card">
+                    <h3>Network/Perimeter</h3>
+                    <ul><li>Cisco ISE</li><li>Forcepoint NGFW</li><li>Infrastructure Monitoring</li></ul>
+                </div>
+                <div class="tech-card">
+                    <h3>SOC / Scripting</h3>
+                    <ul><li>Python Automation</li><li>Bash Scripting</li><li>Linux Hardening</li></ul>
+                </div>
             </div>
         </div>
     </section>
@@ -77,32 +88,32 @@
                 <a href="#" class="project-card" target="_blank">
                     <span class="status badge-progress">In Progress</span>
                     <h3>Enterprise SOC Lab</h3>
-                    <p>SIEM deployment (ELK/Splunk) for real-time log ingestion.</p>
+                    <p>Setting up a distributed SIEM environment for log ingestion.</p>
                     <div class="repo-link"><i class="fab fa-github"></i> View Repo</div>
                 </a>
                 <a href="#" class="project-card" target="_blank">
                     <span class="status badge-progress">Building</span>
                     <h3>Malware Analysis Sandbox</h3>
-                    <p>Isolated environment for dynamic/static analysis.</p>
+                    <p>Isolated environment for dynamic and static analysis.</p>
                     <div class="repo-link"><i class="fab fa-github"></i> View Repo</div>
                 </a>
                 <a href="#" class="project-card" target="_blank">
                     <span class="status badge-progress">In Progress</span>
                     <h3>Threat Intel Honeypot</h3>
-                    <p>Deploying Cowrie to capture brute-force patterns.</p>
+                    <p>Deploying honeypots to capture real-world attack patterns.</p>
                     <div class="repo-link"><i class="fab fa-github"></i> View Repo</div>
                 </a>
                 <a href="#" class="project-card" target="_blank">
                     <span class="status badge-progress">Building</span>
                     <h3>Python Security Automation</h3>
-                    <p>Automated IP reputation & threat intelligence scripts.</p>
+                    <p>Automated IP reputation and threat intel scripts.</p>
                     <div class="repo-link"><i class="fab fa-github"></i> View Repo</div>
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- Investigations / Writeups Section -->
+    <!-- Writeups Section -->
     <section id="writeups" class="section">
         <div class="container">
             <h2 class="section-title">Investigations & Writeups</h2>
@@ -126,7 +137,7 @@
                 </a>
                 <a href="#" class="writeup-item devsecops show">
                     <h4>CI/CD Pipeline Security</h4>
-                    <p>Integrating SAST tools into GitHub Actions workflow.</p>
+                    <p>Integrating SAST tools into a GitHub Actions workflow.</p>
                 </a>
             </div>
         </div>
@@ -135,52 +146,42 @@
     <!-- Certifications Section -->
     <section id="certs" class="section bg-alt">
         <div class="container">
-            <h2 class="section-title">Certifications</h2>
+            <h2 class="section-title">Industry Certifications</h2>
             <div class="cert-grid">
                 <!-- [EDIT HERE: Update href for verification links] -->
-                <a href="#" target="_blank" class="cert-card"><i class="fas fa-certificate"></i> CEHv12</a>
-                <a href="#" target="_blank" class="cert-card"><i class="fas fa-shield-alt"></i> CompTIA Security+</a>
-                <a href="#" target="_blank" class="cert-card"><i class="fab fa-google"></i> Google Cyber Prof.</a>
-                <a href="#" target="_blank" class="cert-card"><i class="fas fa-lock"></i> InfoSecLabs Cert</a>
-                <a href="#" target="_blank" class="cert-card"><i class="fas fa-network-wired"></i> Cisco Intro to Cyber</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Academic Section -->
-    <section id="education" class="section">
-        <div class="container grid-2">
-            <div>
-                <h2 class="section-title">Academic Background</h2>
-                <div class="edu-card">
-                    <h3>B.Tech in Computer Science</h3>
-                    <p>Specialization: IoT, Cybersecurity & Blockchain</p>
-                    <p class="date">2020 – 2024</p>
-                </div>
-            </div>
-            <div>
-                <h2 class="section-title">Technical Core</h2>
-                <div class="tech-card">
-                    <p>Advanced understanding of network protocols, threat modeling, and security automation through hands-on lab environments.</p>
-                </div>
+                <a href="#" target="_blank" class="cert-card">
+                    <i class="fas fa-certificate"></i>
+                    <span>CEHv12 (EC-Council)</span>
+                </a>
+                <a href="#" target="_blank" class="cert-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>CompTIA Security+</span>
+                </a>
+                <a href="#" target="_blank" class="cert-card">
+                    <i class="fab fa-google"></i>
+                    <span>Google Cybersecurity Professional</span>
+                </a>
             </div>
         </div>
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="section bg-alt">
+    <section id="contact" class="section">
         <div class="container">
             <h2 class="section-title">Get In Touch</h2>
             <div class="contact-grid">
                 <div class="contact-info-card">
                     <p><i class="fas fa-envelope"></i> rizzu1307@gmail.com</p>
                     <p><i class="fas fa-phone"></i> +91 9494390398</p>
-                    <!-- [EDIT HERE: Add your links] -->
                     <div class="social-links">
-                        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
-                        <a href="mailto:rizzu1307@gmail.com" class="mail-btn"><i class="fas fa-paper-plane"></i> Email Me Directly</a>
+                        <!-- [EDIT HERE: Add your links] -->
+                        <a href="#" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" target="_blank" title="TryHackMe"><i class="fas fa-terminal"></i></a>
                     </div>
+                    <a href="mailto:rizzu1307@gmail.com" class="mail-btn">
+                        <i class="fas fa-paper-plane"></i> Email Me Directly
+                    </a>
                 </div>
             </div>
         </div>
