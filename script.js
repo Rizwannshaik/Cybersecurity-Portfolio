@@ -6,6 +6,7 @@ function changeTheme(category, btn) {
     localStorage.setItem('selectedTheme', category);
     applyThemeToPage(category);
 
+    // Update button active state
     const buttons = document.querySelectorAll('.btn-filter');
     buttons.forEach(b => b.classList.remove('active'));
     if (btn) btn.classList.add('active');
@@ -73,6 +74,7 @@ if (canvas) {
     setInterval(draw, 33);
 }
 
+// Initialize on load
 document.addEventListener("DOMContentLoaded", () => {
     const savedTheme = localStorage.getItem('selectedTheme') || 'all';
     applyThemeToPage(savedTheme);
