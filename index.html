@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rizwann Shaik | Cybersecurity Researcher</title>
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
@@ -12,41 +12,40 @@
 </head>
 <body class="theme-all">
 
-    <!-- MATRIX CANVAS BACKGROUND -->
+    <!-- MATRIX CANVAS (Subtle Background) -->
     <canvas id="matrixCanvas"></canvas>
 
-    <!-- NAVIGATION (Horizontal Side-by-Side) -->
+    <!-- NAVIGATION (Minimalist & Floating) -->
     <nav>
         <div class="container nav-container">
             <div class="logo"> >_ RS<span class="dot">.</span></div>
-            <ul class            class="nav-links">
+            <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#labs">Labs</a></li>
                 <li><a href="#writeups">Writeups</a></li>
                 <li><a href="#certs">Certifications</a></li>
-                <li><a href="#threat-map">Intel Map</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- HERO SECTION -->
-    <header id="about" class="section hero-section">
+    <header id="about" class="hero-section">
         <div class="container hero-content">
-            <div class="profile-img-container">
+            <div class="profile-img-wrapper">
                 <img src="Rizwann PP Photo.jpeg" alt="Rizwann Shaik" class="profile-img">
             </div>
             <h1>Rizwann <span class="text-gradient">Shaik</span></h1>
             <p class="tagline">Cybersecurity Researcher & Practitioner</p>
-            <p class="bio-short">NOC Engineer transitioning to SOC Operations | Specialized in Network Security, Infrastructure Monitoring, and Incident Response.</p>
+            <p class="bio-short">NOC Engineer transitioning to SOC Operations. Expert in Network Security and Incident Response.</p>
             
-            <div class="contact-mini">
+            <div class="contact-mini-hero">
                 <span><i class="fas fa-envelope"></i> rizzu1307@gmail.com</span>
                 <span><i class="fas fa-phone"></i> +91 9494390398</span>
             </div>
 
-            <div class="hero-actions" style="margin-top: 2rem;">
+            <div class="hero-actions">
                 <a href="Rizwann_Shaik_Resume.pdf" class="btn-primary" target="_blank">
                     <i class="fas fa-file-pdf"></i> Download Resume
                 </a>
@@ -58,7 +57,7 @@
     <section id="experience" class="section">
         <div class="container">
             <h2 class="section-title">Professional <span class="text-gradient">Experience</span></h2>
-            <div class            class="experience-card">
+            <div class            class="exp-card">
                 <div class="exp-header">
                     <div>
                         <h3>Network Engineer (NOC L1/L2)</h3>
@@ -66,18 +65,18 @@
                     </div>
                     <span class="date-badge">Nov 2024 – Aug 2026</span>
                 </div>
-                <p>Monitoring global network and security infrastructure across <strong style="color: var(--primary);">4,000+ locations</strong>. Responsible for ensuring high availability and rapid response to network anomalies within enterprise environments.</p>
-                <ul class="exp-skills">
-                    <li><i class="fas fa-check-circle"></i> SolarWinds & Zabbix (Global Network/Server Monitoring)</li>
-                    <li><i class="fas fa-check-circle"></i> Cisco ISE, Splunk, IPAM & Forcepoint NGFW Log Analysis</li>
-                    <li><i class="fas fa-check-circle"></i> Incident Lifecycle Management via ServiceNow</li>
+                <p>Monitoring global network infrastructure across <strong style="color: var(--primary);">4,000+ locations</strong>. Specialized in incident lifecycle management and rapid response to enterprise-scale anomalies.</p>
+                <ul class="skill-list">
+                    <li><i class="fas fa-check"></i> SolarWinds & Zabbix (Global Monitoring)</li>
+                    <li><i class="fas fa-check"></i> Cisco ISE, Splunk, IPAM & Forcepoint NGFW</li>
+                    <li><i class="fas fa-check"></i> Incident Management via ServiceNow</li>
                 </ul>
             </div>
 
             <div class="tech-grid">
-                <div class="tech-card"><h3>SIEM / EDR</h3><ul><li>Log Aggregation</li><li>Incident Triage</li><li>Threat Hunting</li></ul></div>
-                <div class="tech-card"><h3>Network/Perimeter</h3><ul><li>Cisco ISE</li><li>Forcepoint NGFW</li><li>Infrastructure Monitoring</li></ul></div>
-                <div class="tech-card"><h3>SOC / Scripting</h3><ul><li>Python Automation</li><li>Bash Scripting</li><li>Linux Hardening</li></ul></div>
+                <div class="glass-card"><h3>SIEM / EDR</h3><ul><li>Log Aggregation</li><li>Incident Triage</li><li>Threat Hunting</li></ul></div>
+                <div class="glass-card"><h3>Network/Perimeter</h3><ul><li>Cisco ISE</li><li>NGFW Management</li><li>Infrastructure Monitoring</li></ul></div>
+                <div class="glass-card"><h3>SOC / Scripting</h3><ul><li>Python Automation</li><li>Bash Scripting</li><li>Linux Hardening</li></ul></div>
             </div>
         </div>
     </section>
@@ -85,28 +84,29 @@
     <!-- LABS SECTION -->
     <section id="labs" class="section bg-alt">
         <div class="container">
-            <h2 class="section-title">Home Lab & <span class="text-gradient">Engineering Projects</span></h2>
-            <div class="card-grid">
-                <a href="https://github.com/Rizwannshaik/Enterprise-SOC-homelab" target="_blank" class="project-card">
+            <h2 class="section-title">Home Lab & <span class="text-gradient">Engineering</span></h2>
+            <div class="card-grid" id="labs-container">
+                <!-- Card 1 -->
+                <div class="glass-card project-card">
                     <span class="status badge-progress">Building</span>
                     <h3>Enterprise SOC Lab</h3>
-                    <p>Setting up an enterprise SOC infrastructure for Blue & Red team exposure.</p>
-                </a>
-                <a href="https://github.com/Rizwannshaik/ADMS-v1.0-Advanced-Malware-Detection-Sandbox" target="_blank" class="project-card">
+                    <p>Full infrastructure deployment for Blue/Red team practical training.</p>
+                    <a href="https://github.com/Rizwannshaik/Enterprise-SOC-homelab" target="_blank" class="repo-link"><i class="fab fa-github"></i> View Repo</a>
+                </div>
+                <!-- Card 2 -->
+                <div class="glass-card project-card">
                     <span class="status badge-progress">Released</span>
-                    <h3>ADMS-v1.0 Sandbox</h3>
-                    <p>Isolated environment for dynamic and static malware analysis.</p>
-                </a>
-                <a href="https://github.com/Rizwannshaik/IPForge-Recon-Framework" target="_blank" class="project-card">
+                    <h3>ADMS Malware Sandbox</h3>
+                    <p>Dynamic and static malware analysis environment.</p>
+                    <a href="https://github.com/Rizwannshaik/ADMS-v1.0-Advanced-Malware-Detection-Sandbox" target="_blank" class="repo-link"><i class="fab fa-github"></i> View Repo</a>
+                </div>
+                 <!-- Card 3 -->
+                 <div class="glass-card project-card">
                     <span class="status badge-progress">Released</span>
                     <h3>IPForge Framework</h3>
-                    <p>Python reconnaissance: WAF bypass, Subdomain Enum & IP manipulation.</p>
-                </a>
-                <a href="https://github.com/Rizwannshaik/HoneyPot" target="_blank" class="project-card">
-                    <span class="status badge-progress">In Progress</span>
-                    <h3>Honeypot Prototype</h3>
-                    <p>Deploying honeypots to capture real-world attack patterns.</p>
-                </a>
+                    <p>Python reconnaissance: WAF bypass & Subdomain enumeration.</p>
+                    <a href="https://github.com/Rizwannshaik/IPForge-Recon-Framework" target="_blank" class="repo-link"><i class="fab fa-github"></i> View Repo</a>
+                </div>
             </div>
         </div>
     </section>
@@ -122,29 +122,21 @@
                 <button class="btn-filter" onclick="changeTheme('devsecops', this); filterWriteups('devsecops')">DevSecOps</button>
             </div>
 
-            <div id="writeup-container" class="writeup-container">
+            <div id="writeup-container" class="writeup-grid">
                 <!-- Blue Team -->
                 <a href="https://medium.com/@rizzu1307/soc336-windows-ole-zero-click-rce-exploitation-detected-cve-2025-21298-letsdefend-6b622f2633de" class="writeup-item blue show">
                     <h4>Windows OLE Zero-Click (CVE-2025–21298)</h4>
-                    <p>Investigation of Windows OLE Zero-Click RCE Exploitation attack.</p>
-                </a>
-                <a href="https://medium.com/@rizzu1307/confidential-digital-forensics-walkthrough-20a6832d8e38" class="writeup-item blue show">
-                    <h4>Digital Forensics Walkthrough</h4>
-                    <p>Intercepted a confidential case file involving hidden QR code secrets.</p>
-                </a>
-                <a href="https://medium.com/@rizzu1307/soc127-sql-injection-detected-walkthrough-letsdefend-893818023461" class="writeup-item blue show">
-                    <h4>SQL Injection Investigation</h4>
-                    <p>Investigation of systematically probed web applications.</p>
+                    <p>Deep dive into RCE exploitation and detection.</p>
                 </a>
                 <!-- Red Team -->
                 <a href="#" class="writeup-item red show">
-                    <h4>CTF: Buffer Overflow Exploit</h4>
-                    <p>Step-by-step breakdown of a memory corruption vulnerability.</p>
+                    <h4>Buffer Overflow Exploit</h4>
+                    <p>Memory corruption walkthrough in CTF environment.</p>
                 </a>
                 <!-- DevSecOps -->
                 <a href="#" class="writeup-item devsecops show">
                     <h4>CI/CD Pipeline Security</h4>
-                    <p>Integrating SAST tools into a GitHub Actions workflow.</p>
+                    <p>Integrating SAST tools into GitHub Actions workflows.</p>
                 </a>
             </div>
         </div>
@@ -172,13 +164,12 @@
         </div>
     </section>
 
-    <!-- LIVE THREAT MAP SECTION -->
+    <!-- THREAT MAP SECTION -->
     <section id="threat-map" class="section bg-alt">
         <div class="container">
             <h2 class="section-title">Live <span class="text-gradient">Threat Intel Map</span></h2>
-            <div class="map-container">
-                <!-- Embed the real Radware Threat Map -->
-                <iframe src="https://livethreatmap.radware.com/" style="width:100%; height:500px; border-radius:20px; border: 1px solid var(--primary);" frameborder="0"></iframe>
+            <div class="map-wrapper">
+                <iframe src="https://livethreatmap.radware.com/" frameborder="0"></iframe>
             </div>
         </div>
     </section>
