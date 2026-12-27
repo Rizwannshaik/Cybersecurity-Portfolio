@@ -2,20 +2,20 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content: device-width, initial-scale=1.0">
     <title>Rizwann Shaik | Cybersecurity Researcher</title>
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="theme-all">
 
-    <!-- MATRIX CANVAS (Subtle Background) -->
+    <!-- MATRIX RAIN CANVAS -->
     <canvas id="matrixCanvas"></canvas>
 
-    <!-- NAVIGATION (Minimalist & Floating) -->
+    <!-- NAVIGATION (Side by Side) -->
     <nav>
         <div class="container nav-container">
             <div class="logo"> >_ RS<span class="dot">.</span></div>
@@ -31,16 +31,16 @@
     </nav>
 
     <!-- HERO SECTION -->
-    <header id="about" class="hero-section">
+    <header id="about" class="hero">
         <div class="container hero-content">
             <div class="profile-img-wrapper">
                 <img src="Rizwann PP Photo.jpeg" alt="Rizwann Shaik" class="profile-img">
             </div>
             <h1>Rizwann <span class="text-gradient">Shaik</span></h1>
             <p class="tagline">Cybersecurity Researcher & Practitioner</p>
-            <p class="bio-short">NOC Engineer transitioning to SOC Operations. Expert in Network Security and Incident Response.</p>
+            <p class="bio-short">NOC Engineer transitioning to SOC Operations | Specialized in Network Security, Infrastructure Monitoring, and Incident Response.</p>
             
-            <div class="contact-mini-hero">
+            <div class="contact-mini">
                 <span><i class="fas fa-envelope"></i> rizzu1307@gmail.com</span>
                 <span><i class="fas fa-phone"></i> +91 9494390398</span>
             </div>
@@ -54,10 +54,10 @@
     </header>
 
     <!-- EXPERIENCE SECTION -->
-    <section id="experience" class="section">
+    <section id="experience" class="section bg-alt">
         <div class="container">
             <h2 class="section-title">Professional <span class="text-gradient">Experience</span></h2>
-            <div class            class="exp-card">
+            <div class="exp-card">
                 <div class="exp-header">
                     <div>
                         <h3>Network Engineer (NOC L1/L2)</h3>
@@ -65,7 +65,7 @@
                     </div>
                     <span class="date-badge">Nov 2024 – Aug 2026</span>
                 </div>
-                <p>Monitoring global network infrastructure across <strong style="color: var(--primary);">4,000+ locations</strong>. Specialized in incident lifecycle management and rapid response to enterprise-scale anomalies.</p>
+                <p>Monitoring global network and security infrastructure across <strong style="color: var(--primary);">4,000+ locations</strong>. Responsible for high availability and rapid response to anomalies.</p>
                 <ul class="skill-list">
                     <li><i class="fas fa-check"></i> SolarWinds & Zabbix (Global Monitoring)</li>
                     <li><i class="fas fa-check"></i> Cisco ISE, Splunk, IPAM & Forcepoint NGFW</li>
@@ -73,38 +73,38 @@
                 </ul>
             </div>
 
-            <div class="tech-grid">
+            <div class="grid-3">
                 <div class="glass-card"><h3>SIEM / EDR</h3><ul><li>Log Aggregation</li><li>Incident Triage</li><li>Threat Hunting</li></ul></div>
-                <div class="glass-card"><h3>Network/Perimeter</h3><ul><li>Cisco ISE</li><li>NGFW Management</li><li>Infrastructure Monitoring</li></ul></div>
+                <div class="glass-card"><h3>Network/Perimeter</h3><ul><li>Cisco ISE</li><li>Forcepoint NGFW</li><li>Infrastructure Monitoring</li></ul></div>
                 <div class="glass-card"><h3>SOC / Scripting</h3><ul><li>Python Automation</li><li>Bash Scripting</li><li>Linux Hardening</li></ul></div>
             </div>
         </div>
     </section>
 
     <!-- LABS SECTION -->
-    <section id="labs" class="section bg-alt">
+    <section id="labs" class="section">
         <div class="container">
             <h2 class="section-title">Home Lab & <span class="text-gradient">Engineering</span></h2>
-            <div class="card-grid" id="labs-container">
+            <div class="grid-3" id="labs-container">
                 <!-- Card 1 -->
                 <div class="glass-card project-card">
                     <span class="status badge-progress">Building</span>
                     <h3>Enterprise SOC Lab</h3>
-                    <p>Full infrastructure deployment for Blue/Red team practical training.</p>
+                    <p>Full infrastructure deployment for Blue & Red team training.</p>
                     <a href="https://github.com/Rizwannshaik/Enterprise-SOC-homelab" target="_blank" class="repo-link"><i class="fab fa-github"></i> View Repo</a>
                 </div>
                 <!-- Card 2 -->
                 <div class="glass-card project-card">
                     <span class="status badge-progress">Released</span>
-                    <h3>ADMS Malware Sandbox</h3>
-                    <p>Dynamic and static malware analysis environment.</p>
+                    <h3>ADMS Sandbox</h3>
+                    <p>Advanced Malware Detection Sandbox for analysis.</p>
                     <a href="https://github.com/Rizwannshaik/ADMS-v1.0-Advanced-Malware-Detection-Sandbox" target="_blank" class="repo-link"><i class="fab fa-github"></i> View Repo</a>
                 </div>
-                 <!-- Card 3 -->
-                 <div class="glass-card project-card">
+                <!-- Card 3 -->
+                <div class="glass-card project-card">
                     <span class="status badge-progress">Released</span>
                     <h3>IPForge Framework</h3>
-                    <p>Python reconnaissance: WAF bypass & Subdomain enumeration.</p>
+                    <p>Python reconnaissance: WAF bypass & Subdomain Enum.</p>
                     <a href="https://github.com/Rizwannshaik/IPForge-Recon-Framework" target="_blank" class="repo-link"><i class="fab fa-github"></i> View Repo</a>
                 </div>
             </div>
@@ -112,7 +112,7 @@
     </section>
 
     <!-- WRITEUPS SECTION -->
-    <section id="writeups" class="section">
+    <section id="writeups" class="section bg-alt">
         <div class="container">
             <h2 class="section-title">Investigation <span class="text-gradient">Writeups</span></h2>
             <div class="filter-buttons">
@@ -125,41 +125,26 @@
             <div id="writeup-container" class="writeup-grid">
                 <!-- Blue Team -->
                 <a href="https://medium.com/@rizzu1307/soc336-windows-ole-zero-click-rce-exploitation-detected-cve-2025-21298-letsdefend-6b622f2633de" class="writeup-item blue show">
-                    <h4>Windows OLE Zero-Click (CVE-2025–21298)</h4>
-                    <p>Deep dive into RCE exploitation and detection.</p>
+                    <h4>Windows OLE Zero-Click (CVE-2025)</h4>
+                    <p>Investigation of RCE exploitation.</p>
                 </a>
                 <!-- Red Team -->
                 <a href="#" class="writeup-item red show">
                     <h4>Buffer Overflow Exploit</h4>
-                    <p>Memory corruption walkthrough in CTF environment.</p>
-                </a>
-                <!-- DevSecOps -->
-                <a href="#" class="writeup-item devsecops show">
-                    <h4>CI/CD Pipeline Security</h4>
-                    <p>Integrating SAST tools into GitHub Actions workflows.</p>
+                    <p>Step-by-step CTF walkthrough.</p>
                 </a>
             </div>
         </div>
     </section>
 
     <!-- CERTIFICATIONS SECTION -->
-    <section id="certs" class="section bg-alt">
+    <section id="certs" class="section">
         <div class="container">
             <h2 class="section-title">Industry <span class="text-gradient">Certifications</span></h2>
-            <div class="cert-grid">
-                <a href="https://aspen.eccouncil.org/verify" target="_blank" class="cert-card">
-                    <i class="fas fa-certificate"></i>
-                    <span>CEHv12 (EC-Council)</span>
-                    <small>ID: ECC3572461089</small>
-                </a>
-                <a href="https://cp.certmetrics.com/comptia/en/public/verify/credential/e0a4f314b0e4791964e46154200a927" target="_blank" class="cert-card">
-                    <i class="fas fa-shield-alt"></i>
-                    <span>CompTIA Security+</span>
-                </a>
-                <a href="https://www.coursera.org/api/certificate.v1/pdf/O2C35WMCQUA4" target="_blank" class="cert-card">
-                    <i class="fab fa-google"></i>
-                    <span>Google Cybersecurity</span>
-                </a>
+            <div class="grid-3 cert-grid">
+                <a href="#" class="cert-card"><i class="fas fa-certificate"></i><span>CEHv12 (EC-Council)</span></a>
+                <a href="#" class="cert-card"><i class="fas fa-shield-alt"></i><span>CompTIA Security+</span></a>
+                <a href="#" class="cert-card"><i class="fab fa-google"></i><span>Google Cybersecurity</span></a>
             </div>
         </div>
     </section>
@@ -167,7 +152,7 @@
     <!-- THREAT MAP SECTION -->
     <section id="threat-map" class="section bg-alt">
         <div class="container">
-            <h2 class="section-title">Live <span class="text-gradient">Threat Intel Map</span></h2>
+            <h2 class="section-title">Live <span class="text-gradient">Threat Intel</span></h2>
             <div class="map-wrapper">
                 <iframe src="https://livethreatmap.radware.com/" frameborder="0"></iframe>
             </div>
@@ -176,16 +161,16 @@
 
     <!-- CONTACT SECTION -->
     <footer id="contact" class="section bg-dark">
-        <div class="container">
+        <div class="container text-center">
             <h2 class="section-title">Get In <span class="text-gradient">Touch</span></h2>
             <div class="contact-grid">
                 <div class="contact-info-card">
                     <p><i class="fas fa-envelope"></i> rizzu1307@gmail.com</p>
                     <p><i class="fas fa-phone"></i> +91 9494390398</p>
                     <div class="social-links">
-                        <a href="https://github.com/Rizwannshaik" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/rizwann-shaik/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://tryhackme.com/p/RizwannSHAIK" target="_blank"><i class="fas fa-terminal"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fas fa-terminal"></i></a>
                     </div>
                 </div>
             </div>
