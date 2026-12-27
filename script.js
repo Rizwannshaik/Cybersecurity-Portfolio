@@ -14,6 +14,52 @@ if (canvas) {
         columns = Math.floor(width / fontSize);
         drops = Array(columns).fill(0);
     }
+/**
+ * @function changeTheme
+ * @description Changes the website theme and syncs it across pages using localStorage
+ */
+function changeTheme(category, btn) {
+    // 1. Save choice to localStorage so other pages match!
+    localStorage.setItem('selectedTheme', category);
+
+    // 2. Apply theme immediately
+    applyThemeToPage(category);
+
+    // 3. Update button styling (Visual Feedback)
+    const buttons = document.querySelectorAll('.btn-filter');
+    buttons.forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+}
+
+/**
+ * @function applyThemeToPage
+ * @description Reads the saved theme and applies it to the body
+ */
+function applyThemeToPage(category) {
+    document.body.classList.remove('theme-all', 'theme-blue', 'theme-red', 'theme-devsecops');
+    document.body.classList.add('theme-' + category);
+}
+
+/**
+ * @function filterWriteups
+ * @description Filters investigations on the writeups section
+ */
+function filterWriteups(category) {
+    const items = document.querySelectorAll('.writeup-item');
+    items.forEach(item => {
+        item.classList.remove('show');
+        if (category === 'all' || item.classList.contains(category)) {
+            item.classList.add('show');
+        }
+    });
+}
+
+// Initialize when page loads
+document.addEventListener("DOMContentLoaded", () => {
+    // Load the saved theme from localStorage so it syncs between pages
+    const savedTheme = localStorage.getItem('selectedTheme') || 'all';
+    applyThemeToPage(savedTheme);
+});
 
     function draw() {
         // Use the current theme's primary color for the rain!
