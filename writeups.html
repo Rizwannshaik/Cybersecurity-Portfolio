@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Writeups | Rizwann Shaik</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="theme-all">
+    <!-- PASTE THE SAME <nav> FROM index.html HERE -->
+    <section id="writeups" class="section">
+        <div class="container">
+            <h2 class="section-title">Investigation <span class="text-gradient">Walkthroughs</span></h2>
+            <div class="filter-buttons">
+                <button class="btn-filter active" onclick="changeTheme('all', this)">All</button>
+                <button class="btn-filter" onclick="changeTheme('blue', this)">SOC / Blue Team</button>
+                <button class="btn-filter" onclick="changeTheme('red', this)">Offensive / VAPT</button>
+                <button class="btn-filter" onclick="changeTheme('devsecops', this)">AI Security / DevSecOps</button>
+            </div>
+            <div class="writeup-container">
+                <a href="https://medium.com/@rizzu1307/soc336-windows-ole-zero-click-rce-exploitation-detected-cve-2025-21298-letsdefend-6b622f2633de" class="writeup-item blue show">
+                    <h4>CVE-2025–21298: Windows OLE Zero-Click</h4><p>Investigation of Windows OLE Zero-Click RCE Exploitation.</p>
+                </a>
+                <a href="https://medium.com/@rizzu1307/confidential-digital-forensics-walkthrough-20a6832d8e38" class="writeup-item blue show">
+                    <h4>Digital Forensics Walkthrough</h4><p>Analyzing a confidential case file involving hidden QR codes.</p>
+                </a>
+                <a href="https://medium.com/@rizzu1307/soc127-sql-injection-detected-walkthrough-letsdefend-893818023461" class="writeup-item blue show">
+                    <h4>SQL Injection Investigation</h4><p>Systematic probing of web applications via proxy logs.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
