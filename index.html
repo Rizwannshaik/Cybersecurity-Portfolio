@@ -5,103 +5,10 @@
     <meta name="viewport" content="width=device-scale=1.0">
     <title>Rizwann Shaik | Cybersecurity Researcher</title>
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
+    <link href="https://googleapis.com" rel="stylesheet">
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cloudflare.com">
     <link rel="stylesheet" href="style.css">
-
-    <!-- LAYOUT & ALIGNMENT FIXES -->
-    <style>
-        nav {
-            position: fixed !important;
-            top: 0;
-            left: 0;
-            width: 100%;
-            z-index: 1000;
-        }
-
-        .hero-section {
-            padding-top: 130px !important;
-            padding-bottom: 80px !important;
-            display: flex !important;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-        }
-
-        .hero-content {
-            display: flex !important;
-            flex-direction: column;
-            align-items: center;
-            width: 100%;
-        }
-
-        .profile-img-wrapper {
-            width: 150px !important;
-            height: 150px !important;
-            border-radius: 50%;
-            overflow: hidden;
-            margin: 0 auto 1.5rem auto !important;
-            border: 3px solid #38bdf8;
-            box-shadow: 0 0 25px rgba(56, 189, 248, 0.35);
-            flex-shrink: 0;
-        }
-
-        .profile-img {
-            width: 100% !important;
-            height: 100% !important;
-            object-fit: cover !important;
-            display: block;
-        }
-
-        .bio-short {
-            max-width: 600px;
-            margin: 0.75rem auto 1.5rem auto !important;
-            text-align: center !important;
-        }
-
-        .grid-3 {
-            display: grid !important;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-            align-items: stretch !important;
-            margin-top: 2rem;
-        }
-
-        .tech-card {
-            display: flex !important;
-            flex-direction: column;
-            justify-content: flex-start !important;
-            align-items: flex-start !important;
-            text-align: left !important;
-            padding: 1.75rem !important;
-            height: 100%;
-            box-sizing: border-box;
-        }
-
-        .tech-card .card-title {
-            margin-top: 0 !important;
-            margin-bottom: 1rem !important;
-            width: 100%;
-        }
-
-        .tech-card ul {
-            margin: 0 !important;
-            padding-left: 1.25rem !important;
-            text-align: left !important;
-            width: 100%;
-        }
-
-        .tech-card li {
-            margin-bottom: 0.5rem;
-        }
-
-        @media (max-width: 768px) {
-            .grid-3 {
-                grid-template-columns: 1fr !important;
-            }
-        }
-    </style>
 </head>
 <body class="theme-all">
 
@@ -139,7 +46,7 @@
                 <span><i class="fas fa-phone"></i> +91 9494390398</span>
             </div>
 
-            <div class="hero-actions" style="margin-top: 2rem;">
+            <div class="hero-actions">
                 <a href="Rizwann_Shaik_Resume.pdf" class="btn-primary" target="_blank">
                     <i class="fas fa-file-pdf"></i> Download Resume
                 </a>
@@ -159,7 +66,7 @@
                     </div>
                     <span class="date-badge">Nov 2024 – Aug 2026</span>
                 </div>
-                <p>Monitoring global network and security infrastructure across <strong style="color: var(--primary);">4,000+ locations</strong>. Responsible for high availability and rapid response to anomalies.</p>
+                <p>Monitoring global network and security infrastructure across <strong>4,000+ locations</strong>. Responsible for high availability and rapid response to anomalies.</p>
                 <ul class="skill-list">
                     <li><i class="fas fa-check-circle"></i> SolarWinds & Zabbix (Global Monitoring)</li>
                     <li><i class="fas fa-check-circle"></i> Cisco ISE, Splunk, IPAM & Forcepoint NGFW Log Analysis</li>
@@ -168,9 +75,30 @@
             </div>
 
             <div class="grid-3">
-                <div class="tech-card"><h3 class="card-title">SIEM / EDR</h3><ul><li>Log Aggregation</li><li>Incident Triage</li><li>Threat Hunting</li></ul></div>
-                <div class="tech-card"><h3 class="card-title">Network/Perimeter</h3><ul><li>Cisco ISE</li><li>NGFW Management</li><li>Traffic Analysis</li></ul></div>
-                <div class="tech-card"><h3 class="card-title">SOC / Scripting</h3><ul><li>Python Automation</li><li>Bash Scripting</li><li>Linux Hardening</li></ul></div>
+                <div class="tech-card">
+                    <h3 class="card-title">SIEM / EDR</h3>
+                    <ul>
+                        <li>Log Aggregation</li>
+                        <li>Incident Triage</li>
+                        <li>Threat Hunting</li>
+                    </ul>
+                </div>
+                <div class="tech-card">
+                    <h3 class="card-title">Network/Perimeter</h3>
+                    <ul>
+                        <li>Cisco ISE</li>
+                        <li>NGFW Management</li>
+                        <li>Traffic Analysis</li>
+                    </ul>
+                </div>
+                <div class="tech-card">
+                    <h3 class="card-title">SOC / Scripting</h3>
+                    <ul>
+                        <li>Python Automation</li>
+                        <li>Bash Scripting</li>
+                        <li>Linux Hardening</li>
+                    </ul>
+                </div>
             </div>
         </div>
     </section>
