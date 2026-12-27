@@ -52,7 +52,7 @@ if (canvas) {
 
     function draw() {
         const color = getComputedStyle(document.body).getPropertyValue('--primary');
-        ctx.fillStyle = 'rgba(10, 15, 26, 0.1)'; // Trail effect
+        ctx.fillStyle = 'rgba(10, 15, 26, 0.1)'; 
         ctx.fillRect(0, 0, width, height);
         
         ctx.fillStyle = color;
@@ -73,7 +73,6 @@ if (canvas) {
     setInterval(draw, 33);
 }
 
-// Initialize on load
 document.addEventListener("DOMContentLoaded", () => {
     const savedTheme = localStorage.getItem('selectedTheme') || 'all';
     applyThemeToPage(savedTheme);
