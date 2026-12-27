@@ -4,19 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rizwann Shaik | Cybersecurity Researcher</title>
+    <!-- Global Styles -->
     <link rel="stylesheet" href="style.css">
-    <!-- Font Awesome for icons -->
+    <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Google Fonts: Inter and Fira Code (for that hacker feel) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
 </head>
 <body class="theme-all">
 
-    <!-- Navigation -->
+    <!-- THE MATRIX CANVAS (Background Effect) -->
+    <canvas id="matrixCanvas"></canvas>
+
+    <!-- Navigation (Side-by-side / Horizontal) -->
     <nav>
         <div class="container nav-container">
             <div class="logo"> >_ RS<span class="dot">.</span></div>
-            <ul>
+            <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#labs">Labs</a></li>
@@ -27,10 +31,11 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
+    <!-- Hero Section (About) -->
     <header id="about" class="hero">
-        <div class="container hero-content">
+        <div classs="container hero-content">
             <div class="profile-img-container">
+                <!-- Replace 'Rizwann PP Photo.jpeg' with your actual filename if different -->
                 <img src="Rizwann PP Photo.jpeg" alt="Rizwann Shaik" class="profile-img">
             </div>
             <h1>Rizwann <span class="text-gradient">Shaik</span></h1>
@@ -62,7 +67,7 @@
                     </div>
                     <span class="date-badge">Nov 2024 – Aug 2026</span>
                 </div>
-                <p>Monitoring global network and security infrastructure across <strong>4,000+ locations</strong>. Responsible for ensuring high availability and rapid response to network anomalies within enterprise environments.</p>
+                <p>Monitoring global network and security infrastructure across <strong style="color: var(--primary);">4,000+ locations</strong>. Responsible for ensuring high availability and rapid response to network anomalies within enterprise environments.</p>
                 <ul class="exp-skills">
                     <li><i class="fas fa-check-circle"></i> SolarWinds & Zabbix (Global Network & Server Monitoring)</li>
                     <li><i class="fas fa-check-circle"></i> Cisco ISE, Splunk, IPAM & Forcepoint NGFW Log Analysis</li>
@@ -71,61 +76,51 @@
             </div>
 
             <div class="tech-grid">
-                <div class="tech-card"><h3>SIEM / EDR</h3><ul><li>Log Aggregation</li><li>Incident Triage</li><li>Threat Hunting</li></ul></div>
-                <div class="tech-card"><h3>Network/Perimeter</h3><ul><li>Cisco ISE</li><li>Forcepoint NGFW</li><li>Infrastructure Monitoring</li></ul></div>
-                <div class="tech-card"><h3>SOC / Scripting</h3><ul><li>Python Automation</li><li>Bash Scripting</li><li>Linux Hardening</li></ul></div>
+                <div class="tech-card">
+                    <h3>SIEM / EDR</h3>
+                    <ul><li>Log Aggregation</li><li>Incident Triage</li><li>Threat Hunting</li></ul>
+                </div>
+                <div class="tech-card">
+                    <h3>Network/Perimeter</h3>
+                    <ul><li>Cisco ISE</li><li>Forcepoint NGFW</li><li>Infrastructure Monitoring</li></ul>
+                </div>
+                <div class="tech-card">
+                    <h3>SOC / Scripting</h3>
+                    <ul><li>Python Automation</li><li>Bash Scripting</li><li>Linux Hardening</li></ul>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Labs Section -->
+    <!-- Labs Section (Engineering Projects) -->
     <section id="labs" class="section bg-alt">
         <div class="container">
-            <h2 class="section-title">Home Lab & <span class="text-gradient">Cybersecurity Engineering Projects</span></h2>
-            <div class="card-grid">
-                <!-- GitHub Repositories -->
-                <a href="https://github.com/Rizwannshaik/Enterprise-SOC-homelab" class="project-card" target="_blank">
-                    <span class="status badge-progress">Building</span>
-                    <h3>Enterprise SOC Lab</h3>
-                    <p>Setting up an enterprise SOC infrastructure in home lab for Blue & Red team exposure.</p>
-                    <div class="repo-link"><i class="fab fa-github"></i> View Repo</div>
-                </a>
-                <a href="https://github.com/Rizwannshaik/ADMS-v1.0-Advanced-Malware-Detection-Sandbox" class="project-card" target="_blank">
-                    <span class="status badge-progress">Released</span>
-                    <h3>ADMS-v1.0 Sandbox</h3>
-                    <p>Isolated environment for dynamic and static malware analysis using threat intelligence.</p>
-                    <div class="repo-link"><i class="fab fa-github"></i> View Repo</div>
-                </a>
-                <a href="https://github.com/Rizwannshaik/IPForge-Recon-Framework" class="project-card" target="_blank">
-                    <span class="status badge-progress">Released</span>
-                    <h3>IPForge Framework</h3>
-                    <p>Python reconnaissance: WAF bypass, Subdomain Enum & IP manipulation.</p>
-                    <div class="repo-link"><i class="fab fa-github"></i> View Repo</div>
-                </a>
-                <a href="https://github.com/Rizwannshaik/HoneyPot" class="project-card" target="_blank">
-                    <span class="status badge-progress">In Progress</span>
-                    <h3>Honeypot Prototype</h3>
-                    <p>Deploying honeypot prototypes to capture real-world attack patterns.</p>
-                    <div class="repo-link"><i class="fab fa-github"></i> View Repo</div>
-                </a>
+            <h2 class="section-title">Home Lab & <span class="text-gradient">Cybersecurity Engineering</span></h2>
+            <!-- Pagination Controls for Labs (Managed by JS) -->
+            <div id="labs-pagination" class="pagination-controls"></div>
+
+            <div id="labs-container" class="card-grid">
+                <!-- JavaScript will inject Lab cards here to allow pagination/sliding -->
             </div>
         </div>
     </section>
 
-    <!-- Investigations Section -->
+    <!-- Investigations / Writeups Section (The Theme Shifter) -->
     <section id="writeups" class="section">
         <div class="container">
             <h2 class="section-title">Investigation <span class="text-gradient">Writeups</span></h2>
+            <p style="text-align: center; color: var(--text-dim); margin-bottom: 2rem;">Select a domain to change the environment theme.</p>
             
             <div class="filter-buttons">
                 <button class="btn-filter active" onclick="changeTheme('all', this)">All</button>
-                <button class="btn-filter" onclick="changeTheme('blue', this)">SOC / Blue Team</button>
-                <button class="btn-filter" onclick="changeTheme('red', this)">Offensive / VAPT</button>
-                <button class="btn-filter" onclick="changeTheme('devsecops', this)">AI Security / DevSecOps</button>
+                <button class="btn-filter" onclick="changeTheme('blue', this); filterWriteups('blue')">SOC / Blue Team</button>
+                <button class="btn-filter" onclick="changeTheme('red', this); filterWriteups('red')">Offensive / VAPT</button>
+                <button class="btn-filter" onclick="changeTheme('devsecops', this); filterWriteups('devsecops')">AI Security / DevSecOps</button>
             </div>
 
-            <div class="writeup-container">
-                <!-- Blue Team -->
+            <!-- Container for Writeup Cards -->
+            <div id="writeup-container" class="writeup-container">
+                <!-- Blue Team Items -->
                 <a href="https://medium.com/@rizzu1307/soc336-windows-ole-zero-click-rce-exploitation-detected-cve-2025-21298-letsdefend-6b622f2633de" class="writeup-item blue show">
                     <h4>Windows OLE Zero-Click (CVE-2025–21298)</h4>
                     <p>Investigation of Windows OLE Zero-Click RCE Exploitation attack.</p>
@@ -136,21 +131,24 @@
                 </a>
                 <a href="https://medium.com/@rizzu1307/soc127-sql-injection-detected-walkthrough-letsdefend-893818023461" class="writeup-item blue show">
                     <h4>SQL Injection Investigation</h4>
-                    <p>Investigation of systematically probed public-facing web applications.</p>
+                    <p>Investigation of systematically probed web applications.</p>
                 </a>
 
-                <!-- Red Team -->
+                <!-- Red Team Items -->
                 <a href="#" class="writeup-item red show">
                     <h4>CTF: Buffer Overflow Exploit</h4>
                     <p>Step-by-step breakdown of a memory corruption vulnerability.</p>
                 </a>
 
-                <!-- DevSecOps -->
+                <!-- DevSecOps Items -->
                 <a href="#" class="writeup-item devsecops show">
                     <h4>CI/CD Pipeline Security</h4>
                     <p>Integrating SAST tools into a GitHub Actions workflow.</p>
                 </a>
             </div>
+
+            <!-- Pagination Controls for Writeups -->
+            <div id="writeup-pagination" class="pagination-controls"></div>
         </div>
     </section>
 
@@ -164,7 +162,7 @@
                     <span>CEHv12 (EC-Council)</span>
                     <small>ID: ECC3572461089</small>
                 </a>
-                <a href="https://cp.certmetrics.com/comptia/en/public/verify/credential/e0a4f314b0e4791964e46154200a927" target="_blank" class="cert-card">
+                <a href="https://cp.certmetrics.com/comptia/en/public/verify/credential/e0a4f314b0e4791964e4791964e46154200a927" target="_blank" class="cert-card">
                     <i class="fas fa-shield-alt"></i>
                     <span>CompTIA Security+</span>
                 </a>
@@ -198,9 +196,12 @@
     </section>
 
     <footer>
-        <div class="container"><p>&copy; 2026 Rizwann Shaik. Built for Cybersecurity Excellence.</p></div>
+        <div class="container">
+            <p>&copy; 2026 Rizwann Shaik. Built for Cybersecurity Excellence.</p>
+        </div>
     </footer>
 
+    <!-- Scripts -->
     <script src="script.js"></script>
 </body>
 </html>
