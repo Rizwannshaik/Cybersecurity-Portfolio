@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content: device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-scale=1.0">
     <title>Rizwann Shaik | Cybersecurity Researcher</title>
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
@@ -12,10 +12,10 @@
 </head>
 <body class="theme-all">
 
-    <!-- MATRIX RAIN CANVAS -->
+    <!-- MATRIX CANVAS BACKGROUND -->
     <canvas id="matrixCanvas"></canvas>
 
-    <!-- NAVIGATION (Side by Side) -->
+    <!-- NAVIGATION -->
     <nav>
         <div class="container nav-container">
             <div class="logo"> >_ RS<span class="dot">.</span></div>
@@ -25,6 +25,7 @@
                 <li><a href="#labs">Labs</a></li>
                 <li><a href="#writeups">Writeups</a></li>
                 <li><a href="#certs">Certifications</a></li>
+                <li><a href="#threat-map">Intel Map</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
@@ -45,7 +46,7 @@
                 <span><i class="fas fa-phone"></i> +91 9494390398</span>
             </div>
 
-            <div class="hero-actions">
+            <div class="hero-actions" style="margin-top: 2rem;">
                 <a href="Rizwann_Shaik_Resume.pdf" class="btn-primary" target="_blank">
                     <i class="fas fa-file-pdf"></i> Download Resume
                 </a>
@@ -67,16 +68,16 @@
                 </div>
                 <p>Monitoring global network and security infrastructure across <strong style="color: var(--primary);">4,000+ locations</strong>. Responsible for high availability and rapid response to anomalies.</p>
                 <ul class="skill-list">
-                    <li><i class="fas fa-check"></i> SolarWinds & Zabbix (Global Monitoring)</li>
-                    <li><i class="fas fa-check"></i> Cisco ISE, Splunk, IPAM & Forcepoint NGFW</li>
-                    <li><i class="fas fa-check"></i> Incident Management via ServiceNow</li>
+                    <li><i class="fas fa-check-circle"></i> SolarWinds & Zabbix (Global Monitoring)</li>
+                    <li><i class="fas fa-check-circle"></i> Cisco ISE, Splunk, IPAM & Forcepoint NGFW Log Analysis</li>
+                    <li><i class="fas fa-check-circle"></i> Incident Lifecycle Management via ServiceNow</li>
                 </ul>
             </div>
 
             <div class="grid-3">
-                <div class="glass-card"><h3>SIEM / EDR</h3><ul><li>Log Aggregation</li><li>Incident Triage</li><li>Threat Hunting</li></ul></div>
-                <div class="glass-card"><h3>Network/Perimeter</h3><ul><li>Cisco ISE</li><li>Forcepoint NGFW</li><li>Infrastructure Monitoring</li></ul></div>
-                <div class="glass-card"><h3>SOC / Scripting</h3><ul><li>Python Automation</li><li>Bash Scripting</li><li>Linux Hardening</li></ul></div>
+                <div class="tech-card"><h3>SIEM / EDR</h3><ul><li>Log Aggregation</li><li>Incident Triage</li><li>Threat Hunting</li></ul></div>
+                <div class="tech-card"><h3>Network/Perimeter</h3><ul><li>Cisco ISE</li><li>Forcepoint NGFW</li><li>Infrastructure Monitoring</li></ul></div>
+                <div class="tech-card"><h3>SOC / Scripting</h3><ul><li>Python Automation</li><li>Bash Scripting</li><li>Linux Hardening</li></ul></div>
             </div>
         </div>
     </section>
@@ -84,24 +85,21 @@
     <!-- LABS SECTION -->
     <section id="labs" class="section">
         <div class="container">
-            <h2 class="section-title">Home Lab & <span class="text-gradient">Engineering</span></h2>
+            <h2 class="section-title">Home Lab & <span class="text-gradient">Engineering Projects</span></h2>
             <div class="grid-3" id="labs-container">
-                <!-- Card 1 -->
-                <div class="glass-card project-card">
+                <div class="project-card">
                     <span class="status badge-progress">Building</span>
                     <h3>Enterprise SOC Lab</h3>
                     <p>Full infrastructure deployment for Blue & Red team training.</p>
                     <a href="https://github.com/Rizwannshaik/Enterprise-SOC-homelab" target="_blank" class="repo-link"><i class="fab fa-github"></i> View Repo</a>
                 </div>
-                <!-- Card 2 -->
-                <div class="glass-card project-card">
+                <div class="project-card">
                     <span class="status badge-progress">Released</span>
                     <h3>ADMS Sandbox</h3>
                     <p>Advanced Malware Detection Sandbox for analysis.</p>
                     <a href="https://github.com/Rizwannshaik/ADMS-v1.0-Advanced-Malware-Detection-Sandbox" target="_blank" class="repo-link"><i class="fab fa-github"></i> View Repo</a>
                 </div>
-                <!-- Card 3 -->
-                <div class="glass-card project-card">
+                <div class="project-card">
                     <span class="status badge-progress">Released</span>
                     <h3>IPForge Framework</h3>
                     <p>Python reconnaissance: WAF bypass & Subdomain Enum.</p>
@@ -126,12 +124,17 @@
                 <!-- Blue Team -->
                 <a href="https://medium.com/@rizzu1307/soc336-windows-ole-zero-click-rce-exploitation-detected-cve-2025-21298-letsdefend-6b622f2633de" class="writeup-item blue show">
                     <h4>Windows OLE Zero-Click (CVE-2025)</h4>
-                    <p>Investigation of RCE exploitation.</p>
+                    <p>Deep dive into RCE exploitation.</p>
                 </a>
                 <!-- Red Team -->
                 <a href="#" class="writeup-item red show">
                     <h4>Buffer Overflow Exploit</h4>
-                    <p>Step-by-step CTF walkthrough.</p>
+                    <p>Memory corruption walkthrough.</p>
+                </a>
+                <!-- DevSecOps -->
+                <a href="#" class="writeup-item devsecops show">
+                    <h4>CI/CD Pipeline Security</h4>
+                    <p>Automating SAST in GitHub Actions.</p>
                 </a>
             </div>
         </div>
@@ -141,10 +144,20 @@
     <section id="certs" class="section">
         <div class="container">
             <h2 class="section-title">Industry <span class="text-gradient">Certifications</span></h2>
-            <div class="grid-3 cert-grid">
-                <a href="#" class="cert-card"><i class="fas fa-certificate"></i><span>CEHv12 (EC-Council)</span></a>
-                <a href="#" class="cert-card"><i class="fas fa-shield-alt"></i><span>CompTIA Security+</span></a>
-                <a href="#" class="cert-card"><i class="fab fa-google"></i><span>Google Cybersecurity</span></a>
+            <div class="cert-grid">
+                <a href="https://aspen.eccouncil.org/verify" target="_blank" class="cert-card">
+                    <i class="fas fa-certificate"></i>
+                    <span>CEHv12 (EC-Council)</span>
+                    <small>ID: ECC3572461089</small>
+                </a>
+                <a href="https://cp.certmetrics.com/comptia/en/public/verify/credential/e0a4f314b0e4791964e46154200a927" target="_blank" class="cert-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>CompTIA Security+</span>
+                </a>
+                <a href="https://www.coursera.org/api/certificate.v1/pdf/O2C35WMCQUA4" target="_blank" class="cert-card">
+                    <i class="fab fa-google"></i>
+                    <span>Google Cybersecurity</span>
+                </a>
             </div>
         </div>
     </section>
@@ -152,7 +165,7 @@
     <!-- THREAT MAP SECTION -->
     <section id="threat-map" class="section bg-alt">
         <div class="container">
-            <h2 class="section-title">Live <span class="text-gradient">Threat Intel</span></h2>
+            <h2 class="section-title">Live <span class="text-gradient">Threat Intel Map</span></h2>
             <div class="map-wrapper">
                 <iframe src="https://livethreatmap.radware.com/" frameborder="0"></iframe>
             </div>
@@ -168,10 +181,13 @@
                     <p><i class="fas fa-envelope"></i> rizzu1307@gmail.com</p>
                     <p><i class="fas fa-phone"></i> +91 9494390398</p>
                     <div class="social-links">
-                        <a href="#"><i class="fab fa-github"></i></a>
-                        <a href="#"><i class="fab fa-linkedin"></i></a>
-                        <a href="#"><i class="fas fa-terminal"></i></a>
+                        <a href="https://github.com/Rizwannshaik" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/rizwann-shaik/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://tryhackme.com/p/RizwannSHAIK" target="_blank"><i class="fas fa-terminal"></i></a>
                     </div>
+                    <a href="mailto:rizzu1307@gmail.com" class="mail-btn">
+                        <i class="fas fa-paper-plane"></i> Email Me Directly
+                    </a>
                 </div>
             </div>
         </div>
