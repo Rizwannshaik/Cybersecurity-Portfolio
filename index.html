@@ -5,198 +5,60 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rizwann Shaik | Cybersecurity Researcher</title>
     <link rel="stylesheet" href="style.css">
-    <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body class="theme-all">
 
-    <!-- Navigation -->
     <nav>
         <div class="container nav-container">
             <div class="logo"> >_ RS<span class="dot">.</span></div>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#labs">Labs</a></li>
-                <li><a href="#writeups">Writeups</a></li>
-                <li><a href="#certs">Certifications</a></li>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="labs.html">Labs</a></li>
+                <li><a href="writeups.html">Writeups</a></li>
+                <li><a href="news.html">Live News</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero Section -->
     <header id="about" class="hero">
         <div class="container hero-content">
-            <!-- [EDIT HERE: Replace 'profile.jpg' with your actual photo filename] -->
             <div class="profile-img-container">
+                <!-- Ensure your photo is named 'profile.jpg' in the repo -->
                 <img src="Rizwann PP Photo.jpeg" alt="Rizwann Shaik" class="profile-img">
             </div>
-            <h1>Rizwann Shaik</h1>
+            <h1>Rizwann <span class="text-gradient">Shaik</span></h1>
             <p class="tagline">Cybersecurity Researcher & Practitioner</p>
             <p class="bio-short">NOC Engineer transitioning to SOC Operations | Specialized in Network Security, Infrastructure Monitoring, and Incident Response.</p>
+            
             <div class="contact-mini">
                 <span><i class="fas fa-envelope"></i> rizzu1307@gmail.com</span>
-                <span><i class="fas fa-phone"></i> +91-9494390398</span>
-            </div>
-               <div class="hero-actions">
-  <a href="Rizwann_Shaik_Resume.pdf" class="resume-btn" target="_blank" rel="noopener">
-    <i class="fas fa-file-pdf"></i> Resume
-  </a>
-</div> 
-        </div>
-    </header>
-    <!-- Experience Section -->
-    <section id="experience" class="section">
-        <div class="container">
-            <h2 class="section-title">Professional Experience</h2>
-            <div class="experience-card">
-                <div class="exp-header">
-                    <h3>Network Engineer (NOC L1/L2)</h3>
-                    <span>ITC Infotech</span>
-                    <span class="date-badge">30th Nov 2024 – 7th Aug 2026</span>
-                </div>
-                <p>Monitoring global network and security infrastructure across <strong>4,000+ locations</strong>. Responsible for ensuring high availability and rapid response to network anomalies within enterprise environments.</p>
-                <ul class="exp-skills">
-                    <li><i class="fas fa-check-circle"></i> SolarWinds & Zabbix (Global Network & Server Monitoring)</li>
-                    <li><i class="fas fa-check-circle"></i> Cisco ISE, Splunk, IPAM & Forcepoint NGFW Log Analysis</li>
-                    <li><i class="fas fa-check-circle"></i> Incident Lifecycle Management via ServiceNow</li>
-                </ul>
+                <span><i class="fas fa-phone"></i> +91 9494390398</span>
             </div>
 
-            <div class="tech-grid">
-                <div class="tech-card">
-                    <h3>SIEM / EDR</h3>
-                    <ul><li>Log Aggregation</li><li>Incident Triage</li><li>Threat Hunting</li></ul>
-                </div>
-                <div class="tech-card">
-                    <h3>Network/Perimeter</h3>
-                    <ul><li>Cisco ISE</li><li>Forcepoint NGFW</li><li>Infrastructure Monitoring</li></ul>
-                </div>
-                <div class="tech-card">
-                    <h3>SOC / Scripting</h3>
-                    <ul><li>Python Automation</li><li>Bash Scripting</li><li>Linux Hardening</li></ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Labs Section -->
-    <section id="labs" class="section bg-alt">
-        <div class="container">
-            <h2 class="section-title">Home Lab & Cybersecurity Engineering Projects</h2>
-            <div class="card-grid">
-                <!-- [EDIT HERE: Update href with your GitHub Repo Links] -->
-                <a href="https://github.com/Rizwannshaik/Enterprise-SOC-homelab" class="project-card" target="_blank">
-                    <span class="status badge-progress">Building</span>
-                    <h3>Enterprise SOC Lab</h3>
-                    <p>Setting up an enterprise SOC infrastructure in home lab for Blue & Red team on-hand practical exposure.</p>
-                    <div class="repo-link"><i class="fab fa-github"></i> View Repo</div>
-                </a>
-                <a href="https://github.com/Rizwannshaik/ADMS-v1.0-Advanced-Malware-Detection-Sandbox" class="project-card" target="_blank">
-                    <span class="status badge-progress">Released</span>
-                    <h3>ADMS-v1.0-Advanced-Malware-Detection-Sandbox</h3>
-                    <p>Isolated environment for dynamic and static malware analysis using threat intelligence.</p>
-                    <div class="repo-link"><i class="fab fa-github"></i> View Repo</div>
-                </a>
-                <a href="https://github.com/Rizwannshaik/IPForge-Recon-Framework" class="project-card" target="_blank">
-                    <span class="status badge-progress">Released</span>
-                    <h3>IPForge-Recon-Framework</h3>
-                    <p>Python-based reconnaissance framework designed for Address format manipulation (rare skill), WAF detection + bypass, Endpoint discovery & Subdomain enumeration</p>
-                    <div class="repo-link"><i class="fab fa-github"></i> View Repo</div>
-                </a>
-                <a href="https://github.com/Rizwannshaik/HoneyPot" class="project-card" target="_blank">
-                    <span class="status badge-progress">In Progress</span>
-                    <h3>Honeypot</h3>
-                    <p>Deploying honeypot prototypes to capture real-world attack patterns.</p>
-                    <div class="repo-link"><i class="fab fa-github"></i> View Repo</div>
+            <div class="hero-actions" style="margin-top: 2rem;">
+                <a href="Rizwann_Shaik_Resume.pdf" class="btn-primary" target="_blank">
+                    <i class="fas fa-file-pdf"></i> Download Resume
                 </a>
             </div>
         </div>
-    </section>
+    </header>
 
-    <!-- Writeups Section -->
-    <section id="writeups" class="section">
-        <div class="container">
-            <h2 class="section-title">Investigation Writeups & Walkthroughs</h2>
-            
-            <div class="filter-buttons">
-                <button class="btn-filter active" onclick="changeTheme('all', this)">All</button>
-                <button class="btn-filter" onclick="changeTheme('blue', this)">SOC / Blue Team</button>
-                <button class="btn-filter" onclick="changeTheme('red', this)">Offensive / VAPT</button>
-                <button class="btn-filter" onclick="changeTheme('devsecops', this)">AI Security / DevSecOps</button>
-            </div>
-
-            <div class="writeup-container">
-                <!-- [EDIT HERE: Add your writeup links in the href] -->
-                <a href="https://medium.com/@rizzu1307/soc336-windows-ole-zero-click-rce-exploitation-detected-cve-2025-21298-letsdefend-6b622f2633de" class="writeup-item blue show">
-                    <h4>Windows OLE Zero-Click RCE Exploitation Detected (CVE-2025–21298)</h4>
-                    <p>Investigation of Windows OLE Zero-Click RCE Exploitation attack (CVE-2025–21298).</p>
-                </a>
-                 <a href="https://medium.com/@rizzu1307/confidential-digital-forensics-walkthrough-20a6832d8e38" class="writeup-item blue show">
-                    <h4>Confidential — Digital Forensics Walkthrough</h4>
-                    <p>intercepted a confidential case file belonging to a group of self-declared “black hat hackers.” Inside the document, there is a secret invite code hidden inside a QR code.</p>
-                </a>
-                <a href="https://medium.com/@rizzu1307/soc127-sql-injection-detected-walkthrough-letsdefend-893818023461" class="writeup-item blue show">
-                    <h4>SQL Injection Detected WalkThrough</h4>
-                    <p>Investigation of systematically probed a public-facing web application using multiple SQL injection techniques observed in proxy logs.</p>
-                </a>
-                <a href="https://medium.com/@rizzu1307/soc205-walkthrough-how-a-simple-invoice-email-turned-into-a-malware-incident-9a4471adddbd" class="writeup-item blue show">
-                    <h4> Malicious Macro</h4>
-                    <p>Investigation of phishing-delivered malicious macro execution chain involving a weaponized Office document and suspicious PowerShell activity.</p>
-                </a>
-                <a href="#" class="writeup-item red show">
-                    <h4>CTF: Buffer Overflow Exploit</h4>
-                    <p>Step-by-step breakdown of a memory corruption vulnerability.</p>
-                </a>
-                <a href="#" class="writeup-item devsecops show">
-                    <h4>CI/CD Pipeline Security</h4>
-                    <p>Integrating SAST tools into a GitHub Actions workflow.</p>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Certifications Section -->
-    <section id="certs" class="section bg-alt">
-        <div class="container">
-            <h2 class="section-title">Industry Certifications</h2>
-            <div class="cert-grid">
-                <!-- [EDIT HERE: Update href for verification links] -->
-                <a href="https://aspen.eccouncil.org/verify" target="_blank" class="cert-card">
-                    <i class="fas fa-certificate"></i>
-                    <span>CEHv12 (EC-Council)</span>
-                    (Certificate-ID: ECC3572461089) ->
-                </a>
-                <a href="https://cp.certmetrics.com/comptia/en/public/verify/credential/e0a4f3141b0e4791964e46154200a927" target="_blank" class="cert-card">
-                    <i class="fas fa-shield-alt"></i>
-                    <span>CompTIA Security+ SY0-701</span>
-                                     ->
-                </a>
-                <a href="https://www.coursera.org/api/certificate.v1/pdf/O2C35WMCQUA4" target="_blank" class="cert-card">
-                    <i class="fab fa-google"></i>
-                    <span>Google Cybersecurity Professional</span>
-                                       ->
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
+    <!-- Contact Section (Always at bottom of all pages) -->
     <section id="contact" class="section">
         <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
+            <h2 class="section-title">Get In <span class="text-gradient">Touch</span></h2>
             <div class="contact-grid">
                 <div class="contact-info-card">
                     <p><i class="fas fa-envelope"></i> rizzu1307@gmail.com</p>
                     <p><i class="fas fa-phone"></i> +91 9494390398</p>
                     <div class="social-links">
-                        <!-- [EDIT HERE: Add your links] -->
-                        <a href="https://github.com/Rizwannshaik" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/rizwann-shaik/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://tryhackme.com/p/RizwannSHAIK" target="_blank" title="TryHackMe"><i class="fas fa-terminal"></i></a>
+                        <a href="https://github.com/Rizwannshaik" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/rizwann-shaik/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://tryhackme.com/p/RizwannSHAIK" target="_blank"><i class="fas fa-terminal"></i></a>
                     </div>
                     <a href="mailto:rizzu1307@gmail.com" class="mail-btn">
                         <i class="fas fa-paper-plane"></i> Email Me Directly
@@ -207,9 +69,7 @@
     </section>
 
     <footer>
-        <div class="container">
-            <p>&copy; 2026 Rizwann Shaik. Built for Cybersecurity Excellence.</p>
-        </div>
+        <div class="container"><p>&copy; 2026 Rizwann Shaik. Built for Cybersecurity Excellence.</p></div>
     </footer>
 
     <script src="script.js"></script>
