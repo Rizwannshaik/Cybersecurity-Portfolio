@@ -1,42 +1,31 @@
+/**
+ * @function changeTheme
+ * @description Changes the website color scheme and filters writeups based on category selection
+ */
 function changeTheme(category, btn) {
+    // 1. Update Theme Class on Body (The Engine)
     document.body.classList.remove('theme-all', 'theme-blue', 'theme-red', 'theme-devsecops');
     document.body.classList.add('theme-' + category);
 
+    // 2. Update Button Styling (Visual Feedback)
     const buttons = document.querySelectorAll('.btn-filter');
     buttons.forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
+
+    // 3. Filter Writeups Logic
+    const items = document.querySelectorAll('.writeup-item');
+    items.forEach(item => {
+        item.classList.remove('show');
+        if (category === 'all') {
+            item.classList.add('show');
+        } else if (item.classList.contains(category)) {
+            item.classList.add('show');
+        }
+    });
 }
 
-async function loadLiveNews() {
-    const newsContainer = document.getElementById('news-container');
-    if (!newsContainer) return; 
-
-    try {
-        // This fetches the JSON file created by your GitHub Action every day
-        const response = await fetch('./news.json');
-        if (!response.ok) throw new Error("No news data found yet.");
-        const data = await response.json();
-
-        newsContainer.innerHTML = ''; 
-
-        data.forEach(item => {
-            const card = document.createElement('a');
-            card.href = item.link;
-            card.target = "_blank";
-            card.className = "project-card writeup-item show"; 
-            card.style.display = "block";
-
-            card.innerHTML = `
-                <span class="status badge-progress">Threat Intel</span>
-                <h4>${item.title}</h4>
-                <p>${item.description}</p>
-                <div class="repo-link"><i class="fas fa-external-link-alt"></i> View Intelligence</div>
-            `;
-            newsContainer.appendChild(card);
-        });
-    } catch (error) {
-        newsContainer.innerHTML = '<p>No live news available. Check back later.</p>';
-    }
-}
-
-document.addEventListener('DOMContentLoaded', loadLiveNews);
+// Initialize default view on load
+document.addEventListener("DOMContentLoaded", () => {
+    const firstBtn = document.querySelector('.btn-filter');
+    if(firstBtn) firstBtn.click();
+});
